@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+backend/.deps/
+backend/.deps_stable/
+
+# Local configuration and runtime data
+.env
+*.env
+*.db
+*.sqlite
+*.sqlite3
+backend/labnet.db
+backend/uploads/
+uploads/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+frontend/*.tsbuildinfo
+
+# Local archives and generated bundles
+archive/
+*.zip
+*.tar
+*.tar.gz
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
